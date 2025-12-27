@@ -1,0 +1,10 @@
+numpy
+torch
+torchsummary
+scikit-learn
+pandas
+plotly
+scipy
+mlflow
+joblib
+matplotlib
